@@ -1,8 +1,8 @@
 # Hi, I'm y
 
-Firmware and embedded networking developer.
-I build OpenWrt firmware, Linux kernels and cellular modem tooling for
-5G CPE and portable Wi-Fi devices.
+Hobbyist into firmware and embedded networking.
+In my spare time I build OpenWrt firmware, Linux kernels and cellular
+modem tooling for 5G CPE and portable Wi-Fi devices.
 
 ## What I work on
 
