@@ -1,6 +1,6 @@
 # Hi, I'm y
 
-Open-source firmware and embedded networking developer in Hong Kong.
+Firmware and embedded networking developer.
 I build OpenWrt firmware, Linux kernels and cellular modem tooling for
 5G CPE and portable Wi-Fi devices.
 
