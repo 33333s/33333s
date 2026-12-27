@@ -17,4 +17,3 @@ I build OpenWrt firmware, Linux kernels and cellular modem tooling for
 - [u60pro-store](https://github.com/33333s/u60pro-store) / [u30pro-store](https://github.com/33333s/u30pro-store) — Signed OpenWrt package feeds
 - [Beryl7-Debian](https://github.com/33333s/Beryl7-Debian) / [er2-debian](https://github.com/33333s/er2-debian) — Native Debian ports for ARM routers
 
-Mechanical engineering student. More at [ericsfj.com](https://ericsfj.com).
